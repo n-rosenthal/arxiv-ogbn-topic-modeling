@@ -40,11 +40,9 @@ Teste, $K=50$, média de 5 sementes (desvios, intervalos e testes estão no arti
 .
 ├── README.org
 ├── artigo/            # artigo em org-mode (SBC) e refs.bib
-├── docs/	       # documentação módulo a módulo
+├── docs/	             # documentação módulo a módulo
 ├── presentation/      # slides (Org + Beamer)
 ├── src/               # código: dados, embeddings, grafo, modelos, métricas
-├── results/           # um JSON por modelo, K e semente
-└── intrusao/          # itens, gabarito e respostas do teste de intrusão
 #+end_example
 
 * Ambiente
